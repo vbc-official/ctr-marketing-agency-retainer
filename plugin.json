@@ -1,0 +1,17 @@
+{
+  "name": "ctr-marketing-agency-retainer",
+  "displayName": "Soạn thảo Hợp đồng dịch vụ Marketing/Quảng cáo gắn KPI và quyền tài khoản",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ctr-marketing-agency-retainer",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Soạn thảo Hợp đồng dịch vụ Marketing/Quảng cáo gắn KPI và quyền tài khoản - Hợp đồng dịch vụ Marketing tổng thể | AI Skill Hợp đồng & NĐ 30",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ctr-marketing-agency-retainer cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ctr-marketing-agency-retainer"
+  ]
+}
